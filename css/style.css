@@ -22,6 +22,24 @@ body {
     line-height: 1.6;        /* 1.6 × the font size: easier to read */
 }
 
+mark {
+    background-color: rgba(245, 166, 35, 0.35);   /* see-through orange */
+}
+
+a {
+    color: #1f5fa8;
+    text-decoration: none;   /* removes the underline */
+}
+
+blockquote {
+    font-size: 1.2em;        /* 1.2 × the size of its parent */
+    font-style: italic;
+}
+
+code, pre {
+    font-family: 'Courier New', monospace;
+}
+
 /* ---------- Headings ---------- */
 h1, h2, h3 {
     line-height: 1.2;
@@ -43,27 +61,18 @@ h2 {
     letter-spacing: 2px;
 }
 
+h2::before {
+    content: "// ";
+    color: hsl(37, 91%, 55%);   /* accent orange */
+}
+
+h2 + p::first-line {
+    font-weight: 600;
+}
+
 h3 {
     color: hsl(212, 69%, 39%);      /* the same blue in HSL */
     font-size: 1.2rem;              /* about 19px */
-}
-
-mark {
-    background-color: rgba(245, 166, 35, 0.35);   /* see-through orange */
-}
-
-a {
-    color: #1f5fa8;
-    text-decoration: none;   /* removes the underline */
-}
-
-blockquote {
-    font-size: 1.2em;        /* 1.2 × the size of its parent */
-    font-style: italic;
-}
-
-code, pre {
-    font-family: 'Courier New', monospace;
 }
 
 /* ---------- Components ---------- */
@@ -87,13 +96,87 @@ code, pre {
     background-color: #5a6b7d;
 }
 
+.btn:hover {
+    background-color: #174a84;    /* darker blue */
+}
+
+.btn-secondary:hover {
+    background-color: #445566;
+}
+
+[class*="btn"] {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
 .card {
     background-color: white;
+}
+
+.card:hover {
+    background-color: #fafbfd;
+}
+
+/* ---------- Link states (LVHA) ---------- */
+a:link    { color: #1f5fa8; }     /* not visited yet */
+a:visited { color: #6a3fa0; }     /* already visited */
+a:hover   { color: hsl(37, 91%, 45%); text-decoration: underline; }
+a:active  { color: #b03a2e; }     /* while the mouse button is down */
+
+/* ---------- Link icons ---------- */
+a[href^="https"]::after {
+    content: " ↗";            /* leaves this site */
+}
+
+a[href^="mailto"]::before {
+    content: "✉ ";
+}
+
+a[href^="tel"]::before {
+    content: "☎ ";
+}
+
+a[download]::before {
+    content: "⬇ ";
+}
+
+main a[href$=".html"]::after {
+    content: " →";
+}
+
+nav a[href$=".html"]::after {
+    content: none;
+}
+
+/* ---------- Forms ---------- */
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    border: 2px solid #1f5fa8;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+abbr[title] {
+    cursor: help;
+    text-decoration: underline dotted;
 }
 
 /* ---------- Contact ---------- */
 #contact {
     background-color: #e8eef6;
+}
+
+/* ---------- Lists & Tables ---------- */
+ol li:first-child {
+    font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #eef2f7;
 }
 
 /* ---------- Combinators ---------- */
