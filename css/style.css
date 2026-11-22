@@ -1,44 +1,31 @@
-/* ==========================================
-   Portfolio stylesheet — Akleshiya Abrham
-   ========================================== */
-
-/* Palette
-   Primary  #1f5fa8   (blue, matching logo canvas)
-   Dark     #22313f   (deep navy-slate text)
-   Accent   hsl(37, 91%, 55%)   (warm amber orange)
-   Light    #f4f6f9   (light grey-blue page background)
-*/
-
-/* ---------- Reset ---------- */
 * {
-    box-sizing: border-box;   /* width includes padding and border */
+    box-sizing: border-box;
 }
 
 body {
-    margin: 0;                /* remove the browser's default 8px */
+    margin: 0;
     background-color: #f4f6f9;
-    color: #22313f;                 /* hex */
+    color: #22313f;
     font-family: 'Poppins', Arial, sans-serif;
     font-size: 1rem;
-    line-height: 1.6;        /* 1.6 × the font size: easier to read */
+    line-height: 1.6;
 }
 
-/* ---------- Base ---------- */
 html {
-    font-size: 16px;   /* 1rem = 16px everywhere */
+    font-size: 16px;
 }
 
 mark {
-    background-color: rgba(245, 166, 35, 0.35);   /* see-through orange */
+    background-color: rgba(245, 166, 35, 0.35);
 }
 
 a {
     color: #1f5fa8;
-    text-decoration: none;   /* removes the underline */
+    text-decoration: none;
 }
 
 blockquote {
-    font-size: 1.2em;        /* 1.2 × the size of its parent */
+    font-size: 1.2em;
     font-style: italic;
 }
 
@@ -46,7 +33,6 @@ code, pre {
     font-family: 'Courier New', monospace;
 }
 
-/* ---------- Layout ---------- */
 main {
     max-width: 900px;
     margin: 0 auto;
@@ -77,7 +63,7 @@ header img {
 
 header img {
     border: 4px solid white;
-    border-radius: 50%;   /* rounds the corners into a circle */
+    border-radius: 50%;
 }
 
 section,
@@ -92,33 +78,32 @@ aside {
 }
 
 dialog::backdrop {
-    background-color: rgba(11, 45, 85, 0.6);   /* blue-tinted dimming */
+    background-color: rgba(11, 45, 85, 0.6);
 }
 
-/* ---------- Headings ---------- */
 h1, h2, h3 {
     line-height: 1.2;
     font-weight: 600;
 }
 
 h1 {
-    color: #1f5fa8;                 /* hex */
-    font-size: 2.5rem;              /* 40px */
+    color: #1f5fa8;
+    font-size: 2.5rem;
     text-align: center;
     font-weight: 700;
     text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
 }
 
 h2 {
-    color: rgb(31, 95, 168);        /* the same blue in RGB */
-    font-size: 1.8rem;              /* about 29px */
+    color: rgb(31, 95, 168);
+    font-size: 1.8rem;
     text-transform: uppercase;
     letter-spacing: 2px;
 }
 
 h2::before {
     content: "// ";
-    color: hsl(37, 91%, 55%);   /* accent orange */
+    color: hsl(37, 91%, 55%);
 }
 
 h2 + p::first-line {
@@ -126,22 +111,21 @@ h2 + p::first-line {
 }
 
 h3 {
-    color: hsl(212, 69%, 39%);      /* the same blue in HSL */
-    font-size: 1.2rem;              /* about 19px */
+    color: hsl(212, 69%, 39%);
+    font-size: 1.2rem;
 }
 
-/* ---------- Header Specificity Overrides ---------- */
 header h1 {
-    color: white;                        /* beats h1 (1 point) */
+    color: white;
 }
 
 header .tagline {
-    color: rgba(255, 255, 255, 0.85);   /* 85% white */
+    color: rgba(255, 255, 255, 0.85);
 }
 
 header nav a:link,
 header nav a:visited {
-    color: white;                        /* beats a:link (11 points) */
+    color: white;
     border-color: rgba(255, 255, 255, 0.6);
 }
 
@@ -151,11 +135,10 @@ header nav a:hover {
 
 header .btn {
     background-color: hsl(37, 91%, 55%);
-    background-image: none;              /* prevents button gradient from covering orange */
+    background-image: none;
     color: #22313f;
 }
 
-/* ---------- Components ---------- */
 .tagline {
     text-align: center;
     font-size: 1.2rem;
@@ -167,7 +150,7 @@ header .btn {
     background-color: #1f5fa8;
     background-image: linear-gradient(to bottom, #1f5fa8, #174a84);
     color: white;
-    font-family: inherit;      /* buttons do not inherit fonts by default */
+    font-family: inherit;
     font-size: 1rem;
     border: none;
     cursor: pointer;
@@ -181,7 +164,7 @@ header .btn {
 }
 
 .btn:hover {
-    background-color: #174a84;    /* darker blue */
+    background-color: #174a84;
 }
 
 .btn-secondary:hover {
@@ -216,24 +199,34 @@ header .btn {
 .card img,
 video {
     display: block;
-    max-width: 100%;   /* never wider than the card */
-    height: auto;      /* keep the proportions */
+    max-width: 100%;
+    height: auto;
 }
 
 iframe {
     display: block;
-    max-width: 100%;   /* no height: auto here, iframes have no natural height */
+    max-width: 100%;
 }
 
-/* ---------- Link states (LVHA) ---------- */
-a:link    { color: #1f5fa8; }     /* not visited yet */
-a:visited { color: #6a3fa0; }     /* already visited */
-a:hover   { color: hsl(37, 91%, 45%); text-decoration: underline; }
-a:active  { color: #b03a2e; }     /* while the mouse button is down */
+a:link {
+    color: #1f5fa8;
+}
 
-/* ---------- Link icons ---------- */
+a:visited {
+    color: #6a3fa0;
+}
+
+a:hover {
+    color: hsl(37, 91%, 45%);
+    text-decoration: underline;
+}
+
+a:active {
+    color: #b03a2e;
+}
+
 a[href^="https"]::after {
-    content: " ↗";            /* leaves this site */
+    content: " ↗";
 }
 
 a[href^="mailto"]::before {
@@ -256,7 +249,6 @@ nav a[href$=".html"]::after {
     content: none;
 }
 
-/* ---------- Forms ---------- */
 fieldset {
     margin: 0 0 1rem;
     padding: 1rem;
@@ -285,17 +277,16 @@ abbr[title] {
     text-decoration: underline dotted;
 }
 
-/* ---------- Tables ---------- */
 table {
-    border-collapse: collapse;   /* one line between cells, like cellspacing="0" */
+    border-collapse: collapse;
     margin: 1rem 0;
     background-color: white;
 }
 
 th,
 td {
-    border: 1px solid #c5d0de;   /* like border="1" */
-    padding: 0.5rem 0.75rem;     /* like cellpadding */
+    border: 1px solid #c5d0de;
+    padding: 0.5rem 0.75rem;
 }
 
 caption {
@@ -307,16 +298,14 @@ tbody tr:nth-child(even) {
     background-color: #eef2f7;
 }
 
-/* ---------- Lists ---------- */
 ol li:first-child {
     font-weight: 600;
 }
 
 ul ul {
-    list-style-type: square;     /* like type="square" */
+    list-style-type: square;
 }
 
-/* ---------- Contact ---------- */
 #contact {
     background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
                       url("../images/contact-bg.jpg");
@@ -325,8 +314,6 @@ ul ul {
     background-attachment: fixed;
 }
 
-/* ---------- Combinators ---------- */
-/* descendant: every link inside the menu */
 nav a {
     font-weight: 600;
     text-transform: uppercase;
@@ -337,17 +324,14 @@ nav a {
     border: 2px solid #1f5fa8;
 }
 
-/* child: only paragraphs directly inside a card */
 .card > p {
     color: #5a6b7d;
 }
 
-/* adjacent sibling: the first paragraph after each section heading */
 h2 + p {
     font-size: 1.1rem;
 }
 
-/* general sibling: every label after a legend in the same fieldset */
 legend ~ label {
     font-weight: 600;
 }
