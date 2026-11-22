@@ -9,17 +9,23 @@
    Light    #f4f6f9   (light grey-blue page background)
 */
 
-/* ---------- Base ---------- */
-html {
-    font-size: 16px;   /* 1rem = 16px everywhere */
+/* ---------- Reset ---------- */
+* {
+    box-sizing: border-box;   /* width includes padding and border */
 }
 
 body {
+    margin: 0;                /* remove the browser's default 8px */
     background-color: #f4f6f9;
     color: #22313f;                 /* hex */
     font-family: 'Poppins', Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;        /* 1.6 × the font size: easier to read */
+}
+
+/* ---------- Base ---------- */
+html {
+    font-size: 16px;   /* 1rem = 16px everywhere */
 }
 
 mark {
@@ -38,6 +44,45 @@ blockquote {
 
 code, pre {
     font-family: 'Courier New', monospace;
+}
+
+/* ---------- Layout ---------- */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+header {
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: 3rem;
+}
+
+#logo,
+header img {
+    display: block;
+    margin: 0 auto 1rem;
+}
+
+header img {
+    border: 4px solid white;
+    border-radius: 50%;   /* rounds the corners into a circle */
+}
+
+section,
+aside {
+    margin: 2rem 0;
+    padding: 1.5rem;
+}
+
+aside {
+    border-left: 6px solid hsl(37, 91%, 55%);
 }
 
 /* ---------- Headings ---------- */
@@ -90,6 +135,8 @@ h3 {
     font-size: 1rem;
     border: none;
     cursor: pointer;
+    padding: 0.6rem 1.2rem;
+    margin: 0.5rem 0.25rem 0 0;
 }
 
 .btn-secondary {
@@ -111,10 +158,26 @@ h3 {
 
 .card {
     background-color: white;
+    padding: 1rem 1.5rem;
+    margin: 1rem 0;
+    border: 1px solid #d5dde8;
+    border-left: 4px solid hsl(37, 91%, 55%);
 }
 
 .card:hover {
     background-color: #fafbfd;
+}
+
+.card img,
+video {
+    display: block;
+    max-width: 100%;   /* never wider than the card */
+    height: auto;      /* keep the proportions */
+}
+
+iframe {
+    display: block;
+    max-width: 100%;   /* no height: auto here, iframes have no natural height */
 }
 
 /* ---------- Link states (LVHA) ---------- */
@@ -149,6 +212,12 @@ nav a[href$=".html"]::after {
 }
 
 /* ---------- Forms ---------- */
+fieldset {
+    margin: 0 0 1rem;
+    padding: 1rem;
+    border: 2px solid #d5dde8;
+}
+
 input[type="text"],
 input[type="email"],
 input[type="number"],
@@ -158,6 +227,12 @@ textarea {
     border: 2px solid #1f5fa8;
     font-family: inherit;
     font-size: 1rem;
+    padding: 0.4rem;
+}
+
+label[for^="lvl"] {
+    display: inline-block;
+    width: 7rem;
 }
 
 abbr[title] {
@@ -165,18 +240,40 @@ abbr[title] {
     text-decoration: underline dotted;
 }
 
-/* ---------- Contact ---------- */
-#contact {
-    background-color: #e8eef6;
+/* ---------- Tables ---------- */
+table {
+    border-collapse: collapse;   /* one line between cells, like cellspacing="0" */
+    margin: 1rem 0;
+    background-color: white;
 }
 
-/* ---------- Lists & Tables ---------- */
-ol li:first-child {
+th,
+td {
+    border: 1px solid #c5d0de;   /* like border="1" */
+    padding: 0.5rem 0.75rem;     /* like cellpadding */
+}
+
+caption {
     font-weight: 600;
+    padding: 0.5rem;
 }
 
 tbody tr:nth-child(even) {
     background-color: #eef2f7;
+}
+
+/* ---------- Lists ---------- */
+ol li:first-child {
+    font-weight: 600;
+}
+
+ul ul {
+    list-style-type: square;     /* like type="square" */
+}
+
+/* ---------- Contact ---------- */
+#contact {
+    background-color: #e8eef6;
 }
 
 /* ---------- Combinators ---------- */
@@ -185,6 +282,10 @@ nav a {
     font-weight: 600;
     text-transform: uppercase;
     font-size: 0.9rem;
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    margin: 0.25rem;
+    border: 2px solid #1f5fa8;
 }
 
 /* child: only paragraphs directly inside a card */

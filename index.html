@@ -68,9 +68,11 @@
       </dialog>
 
       <nav>
-        <a href="#about">About</a> | <a href="#skills">Skills</a> |
-        <a href="#projects">Projects</a> | <a href="#education">Education</a> |
-        <a href="#contact">Contact</a> |
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
         <a href="projects.html">All Projects</a>
       </nav>
     </header>
@@ -183,7 +185,7 @@
 
           <li>
             Web Development
-            <ul type="circle">
+            <ul>
               <li><abbr title="HyperText Markup Language">HTML</abbr></li>
               <li>CSS (learning)</li>
               <li>JavaScript (next)</li>
@@ -202,24 +204,24 @@
         <h3>Skill Levels</h3>
 
         <p>
-          HTML:
-          <meter min="0" max="100" value="80" low="30" high="70" optimum="100">
+          <label for="lvl-html">HTML:</label>
+          <meter id="lvl-html" min="0" max="100" value="80" low="30" high="70" optimum="100">
             80%
           </meter>
           80%
         </p>
 
         <p>
-          Python:
-          <meter min="0" max="100" value="70" low="30" high="70" optimum="100">
+          <label for="lvl-python">Python:</label>
+          <meter id="lvl-python" min="0" max="100" value="70" low="30" high="70" optimum="100">
             70%
           </meter>
           70%
         </p>
 
         <p>
-          JavaScript:
-          <meter min="0" max="100" value="20" low="30" high="70" optimum="100">
+          <label for="lvl-js">JavaScript:</label>
+          <meter id="lvl-js" min="0" max="100" value="20" low="30" high="70" optimum="100">
             20%
           </meter>
           20%
@@ -231,7 +233,7 @@
         </canvas>
         <h3>My Learning Roadmap</h3>
 
-        <ol type="1">
+        <ol>
           <li>HTML structure and content</li>
           <li>CSS layout and design</li>
           <li>JavaScript and the DOM</li>
@@ -335,7 +337,7 @@ int main() {
 
         <progress value="40" max="100">40%</progress>
         40%
-        <table border="1" cellpadding="8" cellspacing="0">
+        <table>
           <caption>
             Academic Record — BSc in Software Engineering
           </caption>
