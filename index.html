@@ -175,89 +175,100 @@
       <section id="skills">
         <h2>Skills</h2>
 
-        <ul>
-          <li>
-            Programming Languages
+        <div class="skills-grid">
+          <div>
             <ul>
-              <li>Java</li>
-              <li>C++</li>
-              <li>Python</li>
+              <li>
+                Programming Languages
+                <ul>
+                  <li>Java</li>
+                  <li>C++</li>
+                  <li>Python</li>
+                </ul>
+              </li>
+
+              <li>
+                Web Development
+                <ul>
+                  <li><abbr title="HyperText Markup Language">HTML</abbr></li>
+                  <li>CSS (learning)</li>
+                  <li>JavaScript (next)</li>
+                </ul>
+              </li>
+
+              <li>
+                Soft Skills
+                <ul>
+                  <li>Teamwork</li>
+                  <li>Presenting</li>
+                </ul>
+              </li>
             </ul>
-          </li>
+          </div>
 
-          <li>
-            Web Development
-            <ul>
-              <li><abbr title="HyperText Markup Language">HTML</abbr></li>
-              <li>CSS (learning)</li>
-              <li>JavaScript (next)</li>
-            </ul>
-          </li>
+          <div>
+            <h3>Skill Levels</h3>
 
-          <li>
-            Soft Skills
-            <ul>
-              <li>Teamwork</li>
-              <li>Presenting</li>
-            </ul>
-          </li>
-        </ul>
+            <p class="skill-row">
+              <label for="lvl-html">HTML:</label>
+              <meter id="lvl-html" min="0" max="100" value="80" low="30" high="70" optimum="100">
+                80%
+              </meter>
+              80%
+            </p>
 
-        <h3>Skill Levels</h3>
+            <p class="skill-row">
+              <label for="lvl-python">Python:</label>
+              <meter id="lvl-python" min="0" max="100" value="70" low="30" high="70" optimum="100">
+                70%
+              </meter>
+              70%
+            </p>
 
-        <p class="skill-row">
-          <label for="lvl-html">HTML:</label>
-          <meter id="lvl-html" min="0" max="100" value="80" low="30" high="70" optimum="100">
-            80%
-          </meter>
-          80%
-        </p>
+            <p class="skill-row">
+              <label for="lvl-js">JavaScript:</label>
+              <meter id="lvl-js" min="0" max="100" value="20" low="30" high="70" optimum="100">
+                20%
+              </meter>
+              20%
+            </p>
+            <h3>My Skill Chart</h3>
 
-        <p class="skill-row">
-          <label for="lvl-python">Python:</label>
-          <meter id="lvl-python" min="0" max="100" value="70" low="30" high="70" optimum="100">
-            70%
-          </meter>
-          70%
-        </p>
+            <canvas id="skill-chart" width="300" height="150">
+              A chart showing my programming skill levels.
+            </canvas>
+          </div>
 
-        <p class="skill-row">
-          <label for="lvl-js">JavaScript:</label>
-          <meter id="lvl-js" min="0" max="100" value="20" low="30" high="70" optimum="100">
-            20%
-          </meter>
-          20%
-        </p>
-        <h3>My Skill Chart</h3>
+          <div>
+            <h3>My Learning Roadmap</h3>
 
-        <canvas id="skill-chart" width="300" height="150">
-          A chart showing my programming skill levels.
-        </canvas>
-        <h3>My Learning Roadmap</h3>
+            <ol>
+              <li>HTML structure and content</li>
+              <li>CSS layout and design</li>
+              <li>JavaScript and the DOM</li>
+              <li>PHP and databases</li>
+              <li>Deploy my portfolio online</li>
+            </ol>
+          </div>
 
-        <ol>
-          <li>HTML structure and content</li>
-          <li>CSS layout and design</li>
-          <li>JavaScript and the DOM</li>
-          <li>PHP and databases</li>
-          <li>Deploy my portfolio online</li>
-        </ol>
+          <div>
+            <h3>Tools I Use</h3>
 
-        <h3>Tools I Use</h3>
+            <dl>
+              <dt>VS Code</dt>
+              <dd>The code editor I use for every lab.</dd>
 
-        <dl>
-          <dt>VS Code</dt>
-          <dd>The code editor I use for every lab.</dd>
+              <dt>Firefox DevTools</dt>
+              <dd>
+                Inspects the <abbr title="HyperText Markup Language">HTML</abbr> of
+                any page and helps me find mistakes.
+              </dd>
 
-          <dt>Firefox DevTools</dt>
-          <dd>
-            Inspects the <abbr title="HyperText Markup Language">HTML</abbr> of
-            any page and helps me find mistakes.
-          </dd>
-
-          <dt>Git and GitHub</dt>
-          <dd>Saves versions of my code and shares my projects online.</dd>
-        </dl>
+              <dt>Git and GitHub</dt>
+              <dd>Saves versions of my code and shares my projects online.</dd>
+            </dl>
+          </div>
+        </div>
       </section>
 
       <hr />
@@ -265,41 +276,43 @@
       <section id="projects">
         <h2>Projects</h2>
 
-        <article class="card">
-          <h3>ReadLater web app</h3>
+        <div class="project-grid">
+          <article class="card">
+            <h3>ReadLater web app</h3>
 
-          <img
-            src="images/ReadLater.png"
-            alt="Screenshot of my ReadLater project"
-            width="300"
-          />
+            <img
+              src="images/ReadLater.png"
+              alt="Screenshot of my ReadLater project"
+              width="300"
+            />
 
-          <p>
-            Read Later is a web application that allows users to save articles
-            from the internet and read them later.
-          </p>
-        </article>
+            <p>
+              Read Later is a web application that allows users to save articles
+              from the internet and read them later.
+            </p>
+          </article>
 
-        <article class="card">
-          <h3>Infinity Books <span class="badge">New</span></h3>
+          <article class="card">
+            <h3>Infinity Books <span class="badge">New</span></h3>
 
-          <img
-            src="images/Infinity_Books.png"
-            alt="Screenshot of my Infinity Books project"
-            width="300"
-          />
+            <img
+              src="images/Infinity_Books.png"
+              alt="Screenshot of my Infinity Books project"
+              width="300"
+            />
 
-          <p>
-            Infinity Books is a digital library application that allows users to
-            browse books, search, and manage their favorite books.
-          </p>
-        </article>
+            <p>
+              Infinity Books is a digital library application that allows users to
+              browse books, search, and manage their favorite books.
+            </p>
+          </article>
 
-        <h3>My First Program</h3>
+          <article class="card">
+            <h3>My First Program</h3>
 
-        <p>My First C++ Program:</p>
+            <p>My First C++ Program:</p>
 
-        <pre><code>#include &lt;iostream&gt;
+            <pre><code>#include &lt;iostream&gt;
 using namespace std;
 
 int main() {
@@ -309,15 +322,17 @@ int main() {
     return 0;
 }</code></pre>
 
-        <p>
-          My first Python program was
-          <code>print("Hello, World!")</code>.
-        </p>
+            <p>
+              My first Python program was
+              <code>print("Hello, World!")</code>.
+            </p>
 
-        <p>Here is a simple loop:</p>
+            <p>Here is a simple loop:</p>
 
-        <pre><code>for i in range(3):
+            <pre><code>for i in range(3):
     print("Hello! Printing a greeting three times, once for each value of i:", i)</code></pre>
+          </article>
+        </div>
 
         <p>
           <a href="projects.html">See all my projects →</a>
