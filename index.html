@@ -31,41 +31,43 @@
       <canvas id="logo" width="120" height="120">
         Akleshiya Abrham logo
       </canvas>
-      <h1>Akleshiya Abrham</h1>
-
       <img src="images/profile.jpg" alt="A photo of Akleshiya" width="200" />
 
-      <p class="tagline">Software Engineering student and aspiring web developer.</p>
+      <div class="hero-text">
+        <h1>Akleshiya Abrham</h1>
 
-      <button
-        type="button"
-        class="btn"
-        onclick="document.getElementById('hire-dialog').showModal()"
-      >
-        Hire me
-      </button>
-
-      <dialog id="hire-dialog">
-        <h2>Available for internships</h2>
-
-        <p>
-          I am available for internships and freelance web projects from June
-          2027.
-        </p>
-
-        <p>
-          Send me a message or download my
-          <abbr title="Curriculum Vitae">CV</abbr>.
-        </p>
+        <p class="tagline">Software Engineering student and aspiring web developer.</p>
 
         <button
           type="button"
-          class="btn btn-secondary"
-          onclick="document.getElementById('hire-dialog').close()"
+          class="btn"
+          onclick="document.getElementById('hire-dialog').showModal()"
         >
-          Close
+          Hire me
         </button>
-      </dialog>
+
+        <dialog id="hire-dialog">
+          <h2>Available for internships</h2>
+
+          <p>
+            I am available for internships and freelance web projects from June
+            2027.
+          </p>
+
+          <p>
+            Send me a message or download my
+            <abbr title="Curriculum Vitae">CV</abbr>.
+          </p>
+
+          <button
+            type="button"
+            class="btn btn-secondary"
+            onclick="document.getElementById('hire-dialog').close()"
+          >
+            Close
+          </button>
+        </dialog>
+      </div>
     </header>
 
     <nav>
@@ -203,7 +205,7 @@
 
         <h3>Skill Levels</h3>
 
-        <p>
+        <p class="skill-row">
           <label for="lvl-html">HTML:</label>
           <meter id="lvl-html" min="0" max="100" value="80" low="30" high="70" optimum="100">
             80%
@@ -211,7 +213,7 @@
           80%
         </p>
 
-        <p>
+        <p class="skill-row">
           <label for="lvl-python">Python:</label>
           <meter id="lvl-python" min="0" max="100" value="70" low="30" high="70" optimum="100">
             70%
@@ -219,7 +221,7 @@
           70%
         </p>
 
-        <p>
+        <p class="skill-row">
           <label for="lvl-js">JavaScript:</label>
           <meter id="lvl-js" min="0" max="100" value="20" low="30" high="70" optimum="100">
             20%
@@ -416,35 +418,37 @@ int main() {
           Ethiopia
         </p>
 
-        <p>
-          Email:
-          <a href="mailto:akleshiya26071998@gmail.com">
-            akleshiya26071998@gmail.com
-          </a>
-        </p>
+        <div class="contact-links">
+          <p>
+            Email:
+            <a href="mailto:akleshiya26071998@gmail.com">
+              akleshiya26071998@gmail.com
+            </a>
+          </p>
 
-        <p>
-          Phone:
-          <a href="tel:+251945819261">+251&nbsp;945&nbsp;819&nbsp;261</a>
-        </p>
+          <p>
+            Phone:
+            <a href="tel:+251945819261">+251&nbsp;945&nbsp;819&nbsp;261</a>
+          </p>
 
-        <p>
-          GitHub:
-          <a href="https://github.com/ecclesiaabrham">GitHub Profile</a>
-        </p>
+          <p>
+            GitHub:
+            <a href="https://github.com/ecclesiaabrham">GitHub Profile</a>
+          </p>
 
-        <p>
-          LinkedIn:
-          <a href="https://www.linkedin.com/in/ecclesiaabrham">
-            LinkedIn Profile
-          </a>
-        </p>
+          <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/ecclesiaabrham">
+              LinkedIn Profile
+            </a>
+          </p>
 
-        <p>
-          <a href="files/my_cv.docx" download>
-            Download My <abbr title="Curriculum Vitae">CV</abbr> (DOCX)
-          </a>
-        </p>
+          <p>
+            <a href="files/my_cv.docx" download>
+              Download My <abbr title="Curriculum Vitae">CV</abbr> (DOCX)
+            </a>
+          </p>
+        </div>
 
         <h3>Connect with me</h3>
 
@@ -627,11 +631,11 @@ int main() {
 
     <footer>
       <p>&copy; 2026 Akleshiya Abrham. All rights reserved.</p>
+      <p>
+        Last updated:
+        <time datetime="2026-11-04">4 November 2026</time>
+      </p>
     </footer>
-    <p>
-      Last updated:
-      <time datetime="2026-11-04">4 November 2026</time>
-    </p>
 
     <script>
       const canvas = document.getElementById("logo");
